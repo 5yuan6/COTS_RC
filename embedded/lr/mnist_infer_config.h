@@ -1,0 +1,8 @@
+#ifndef MNIST_INFER_CONFIG_H
+#define MNIST_INFER_CONFIG_H
+
+#define FEATURE_DIM_RAW 196U
+#define N_CLASSES 10U
+#define FLOAT_PRECISION_EPS 1.0e-8f
+
+#endif
